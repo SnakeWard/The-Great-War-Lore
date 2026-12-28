@@ -23,14 +23,15 @@ The next day in the old film, the guns fall quiet. In the cinema eighteen years 
 | [02 · Four prints of the same war](World.md) | The four playable powers, occupied territories, Australian industry and the Levant |
 | [03 · Children Travel Half Fare](Prologue.md) | The complete branching Bellevoie script, from the Palace to the return train |
 | [04 · Wood and Wire](Campaign.md) | Four commands, twelve main dispatches, three French sorties and the last flight of Phase I |
+| [05 · Paid on Friday](Mercenaries.md) | Independent campaign, first payday, three competing offers and the cost of bringing the crew home |
 
 ![Jeanne and Luc examine a film strip in the Palace projection booth](https://github.com/user-attachments/assets/2daa0f65-dd80-439d-a0c3-4a2013b14b4b)
 
 *The Palace, 1936. Albert lets them look through the trims while the comedy is on.*
 
-## Continuity desk  ·  Draft 0.2
+## Continuity desk  ·  Draft 0.3
 
-**Author's foundation.** One continuous Great War. Four starting affiliations. A rotating globe with dated departures, changing battle lines and higher rewards behind them. National workshops, historical and invented planes, overhead and side-scrolling flight. The 1930s monochrome print supplies the look throughout.
+**Author's foundation.** One continuous Great War. Four national commands and a fifth independent mercenary start. A rotating globe with dated departures, changing battle lines and higher rewards behind them. National workshops, historical and invented planes, overhead and side-scrolling flight. The 1930s monochrome print supplies the look throughout.
 
 **The Union Wars precede the Great War.** Canada joins the United States early. Together they conquer Mexico and continue south until the Union controls the Americas. Isolation abroad leaves experienced crews free for hire. The Golden Age of Mercenaries begins with the first fighting in 1914.
 
@@ -38,7 +39,7 @@ The next day in the old film, the guns fall quiet. In the cinema eighteen years 
 
 **For review.** The exact dates of the Union Wars, the wagon agreement, the Maes family, the mission outcomes and all prototype names are story proposals. This is alternate history. The newsreels can lie. The chronology records what happened in the proposed world.
 
-**Where the player starts.** Select any of four film collections. Each begins with the shared prologue, which veteran players may skip. The collection determines whose command desk opens afterwards. In 1918 a British pilot may know a Union flyer by the name of his company. By 1936 she might have fought both beside him and against him.
+**Where the player starts.** Choose one of four film cans or open the mechanic's account book. All five share the skippable Bellevoie prologue. The ledger opens a rented hangar with a secondhand biplane, one mechanic and debts due on Friday. In 1918 a British pilot may know a Union flyer by the name of his company. By 1936 she might have fought both beside him and against him.
 
 **Where Phase I stops.** The last flight on 31 December 1924 opens a crate containing the first production drawing for the next phase. Nothing beyond the simple propeller era enters combat here.
 
