@@ -2,7 +2,7 @@
 
 [Archive](README.md) · [Four commands](World.md) · [Bellevoie](Prologue.md)
 
-**Phase I · Flight design draft.** Four desks, twelve selectable dispatches and one shared closing flight. A crew can finish a short campaign in four sorties after the prologue. The rotating globe lets the player change desks between windows. The film cans advance together.
+**Phase I · Flight design draft.** Four desks, twelve main dispatches, an optional three-sortie French front and one shared closing flight. A crew can finish a short campaign in four sorties after the prologue. The rotating globe lets the player change desks between windows. The film cans advance together.
 
 ## What a pilot can hear
 
@@ -51,7 +51,7 @@ Select one print. Its date is the date on the film. The other incidents still ha
 | ID · service at the time | Departure · view · initial depth | Player action and result | If unflown |
 | --- | --- | --- | --- |
 | B1 · British coastal patrol | Feb 1919 · Dover · overhead · 1 | **Thursday Boats.** Follow the lamp keeper's skiff through two crossing patrols. His lamps open the outer pier. | The boats sail dark. Move the coastal edge back. |
-| U1 · Canadian mail flight | Dec 1921 · Newfoundland · profile · 0 | **Mr Baird.** Find the mail float by a square repair in the rudder. Tom saves a seaplane mooring. | The crew rows ashore. The mooring closes. |
+| U1 · Canadian contract mail flight | Dec 1921 · Newfoundland · profile · 0 | **Mr Baird.** Find the mail float by a square repair in the rudder. Tom saves a seaplane mooring. | The crew rows ashore. The mooring closes. |
 | S1 · Japanese port service | Dec 1921 · Sea of Japan · profile · 1 | **First Ferry.** Carry a launch's broken shaft to the foundry before the fog closes. Open the island strip. | The night shift sleeps at work. Lose the island crossing. |
 | G1 · Italian evaluation unit | Oct 1922 · Alps · overhead · 2 | **The Key Again.** Follow Jules's motorcycle over the pass with the duplicate register. Open the meadow. | Ada signs. Her crew stays, the register goes missing. Close the pass. |
 
@@ -69,7 +69,7 @@ Select one print. Its date is the date on the film. The other incidents still ha
 
 | ID · desk | Departure · view · initial depth | Player action and result | If unflown |
 | --- | --- | --- | --- |
-| B2 · Britannic | Feb 1923 · Channel · profile · 2 | **One Last Bag.** Deliver Canadian pay packets to the departing launch. Open the customs pontoon. | The pay goes back to London. Tom will not vouch for Nell in the close. |
+| B2 · Britannic | Feb 1923 · Channel · profile · 2 | **One Last Bag.** Carry the final Britannic wages of Tom's Canadian mercenary company to the departing launch. Open the customs pontoon. | The pay goes back to London. Tom will not vouch for Nell in the close. |
 | U2 · Union | Jul 1923 · Melbourne · profile · 1 | **Matched Set.** Guide the salvage launch to the stranded crew or the wrecked engine. Crew opens a repair pier, engine grants a free fitting. | The exchange buys a new engine and closes the pier. |
 | S2 · Eastern agreement | May 1924 · Vladivostok · overhead · 2 | **Nine Minutes.** Identify the ambulance convoy by the missing roof panel. Return its drivers and Lin opens a rail strip. | Lin sends the aircraft to a longer diversion field. |
 | G2 · German Occupations | Jun 1924 · occupied Poland · overhead · 1 | **Lunch Money.** Cover the shift leaving the works. Zofia sends one token each way. Open the factory siding. | Zofia pockets the last token. The factory siding closes. |
@@ -83,6 +83,68 @@ Select one print. Its date is the date on the film. The other incidents still ha
 **FOREMAN**  I know five of them. What's he do?
 
 **INÉS**  He tells the other five when they're wrong.
+
+### B2  /  The signatures
+
+*Nell is counting envelopes on the pontoon. Tom has brought his own pen.*
+
+**NELL**  I make it seventeen. You came over with eighteen.
+
+**TOM**  He wants paying in person.
+
+**NELL**  Well, where is he?
+
+*Tom points across the Channel.*
+
+**TOM**  Do you remember the fellow who kept trying to shoot us down on Tuesday?
+
+**NELL**  With the yellow wheels?
+
+**TOM**  He'd like you to put his money in the post.
+
+## The French front  /  The school road
+
+**Optional reel • Spring 1919 • All four collections.** Open the French photograph beside the globe at any time after Bellevoie. Fly as Marcel Roux or the hired crews attached to his sector. The sequence has its own clock. Returning to the command desk restores the date on the main timetable. The outcome stays on the French map. Skipping it leaves the road contested.
+
+### Taking a contract
+
+The Union's isolation keeps its regular army home. A Union workshop can still sell a Roughneck to a private company. On the dispatch card show the employer, the crew's home workshop, the term, the fee and the cost of bringing a downed crew home. The employer gives today's orders. The workshop gets the aircraft marks. The Union acquires no territory when its citizens complete a foreign job.
+
+Choose one term before F1. The **commune** offers 3 cash and reserves an ambulance for the tunnel. The **railway** pays 6 and requires the player's recovery lorry to haul bridge timber during F2. A downed crew then has to wait for the road to open. The **French army** pays 4 and assigns a second observer who keeps the artillery marks visible through smoke. Cash buys repairs and crew recovery. National marks still follow the depth table. Settle the fee once after F3. The print records who made it home.
+
+### F1 · The school bell · 06.10 · Overhead · Depth 1
+
+Marcel photographs the French infantry panels, a German gun position and the tunnel where Édith holds class. Enemy observation aircraft follow his turn. Stay long enough to expose all three plates or get clear before they can follow him home.
+
+With all three plates, French gunners lift their fire before the children leave the tunnel. With a missing plate, the gunners wait for a runner and the tanks in F2 arrive late. The school bell rings once the last child is clear. Use a white square as the equivalent visual cue.
+
+### F2 · Six feet of road · 08.30 · Profile · Depth 2
+
+French infantry hold the near bank. German guns cover the causeway. Two French tanks nose out under smoke while engineers bring up timber. The player's aircraft cannot occupy the far bank. Keep the observation plane off the engineers or draw the escort away from the ammunition lorries. A tank reaching the bridge pins the defenders long enough for infantry to cross. Without the timber the tanks stop at the water. Without ammunition the infantry fall back at dusk.
+
+On the map, move the infantry flag when the men cross. Keep the artillery hatching until the hostile observation post loses sight of the road. Leave the sky contested until the last enemy patrol breaks away. Show each change as it happens.
+
+### F3 · The dismissal · 15.40 · Overhead into profile · Depth 0–2
+
+Return over the morning's battlefield. If the infantry have ammunition, they can hold the crossing through dusk. Otherwise the train must collect the school party before the withdrawal. Start at depth 2. Subtract one for the far bank and one for a road clear of observed fire. The air marker determines whether a fighter patrol follows the player into the valley. Follow the children’s handcart from overhead. Change cameras at the tunnel mouth.
+
+If the crossing holds through dusk, escort the school party and the waiting crews to the west bank. If it falls, cover the narrow-gauge train backing into the tunnel to collect them. The last carriage can take the repair tools or a stranded crew. The commune's ambulance can carry the crew separately. A lost tool chest closes the forward workshop until a recovery flight. A crew left waiting reappears on the next contract board by name.
+
+*At dusk a French corporal takes down the direction board. A hired driver holds the ladder.*
+
+**DRIVER**  Giving it up, then?
+
+**CORPORAL**  Turn it over.
+
+*On the back, in schoolroom chalk, are the names of the children who came through. The corporal counts them against Édith's register.*
+
+**CORPORAL**  Where's Paul?
+
+**ÉDITH**  Holding the ladder.
+
+*The driver looks at his hands. A small pair of hands has closed round the rung below his.*
+
+The result card reports the crossing, the road, the sky and the roll call separately. France continues the war in every outcome.
 
 ## Window C  /  December 1924  /  A number in two places
 
