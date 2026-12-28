@@ -5,19 +5,33 @@
 > **Minutes of the Bellevoie goods office, 12 November 1918**  
 > Mr Delcourt requests that the word *empty* be defined before the afternoon shift.
 
-This is the writers' chronology. The town and every treaty, incident and political settlement below are fictional. The armistice of 11 November 1918 is the historical hinge. Our invention is the transport annex signed later that day.
+This is the writers' chronology. The town and every treaty, incident and political settlement below are fictional. Our history diverges before 1914 in the Americas. The transport annex of November 1918 explains why the fighting resumes after the halt in Europe.
+
+## Before 1914  /  The Union Wars
+
+**The northern alliance.** Canada joins the United States early in the Union Wars. Their joint command brings Canadian rail crews, shipyards and regiments into the campaign against Mexico. Canada enters as a partner. Mexico enters by conquest.
+
+**The long southern campaign.** The allies push through Central America. The last South American campaigns are fought over river ports, mountain railways and the right to collect customs. By the eve of the Great War the Union controls the whole of the Americas. The dates of the individual campaigns remain open.
+
+The first Union atlas shows one border around the hemisphere. Inés Varela's school atlas has a slip of paper pasted over the name of her country. Her father holds the page up to the lamp so she can read both.
+
+**Demobilisation.** The Union keeps garrisons across its conquests and sends thousands of experienced hands home. Its government promises there will be no more foreign wars. For the first time in years a good mechanic can be had for the price of his passage.
 
 ## 1914–18  /  Before the halt
 
-**August 1914.** The Maes family lets the railway knock a hole through the garden wall so stretcher parties can get to the platform without using the stairs. They are promised a new wall when the emergency ends. Jeanne keeps the estimate in the kitchen drawer.
+**August 1914 · The Golden Age of Mercenaries begins.** The Union refuses to send an expeditionary army into the Great War. Its citizens remain free to sign foreign articles. Recruiting offices open beside the pay offices where veterans collect their last Union wages. The first contracts are for gunners, drivers, railwaymen, farriers and mechanics. A buyer who needs an entire crew offers to keep the men together. Before long the price of a contract includes the horses.
+
+**August 1914 · Bellevoie.** The Maes family lets the railway knock a hole through the garden wall so stretcher parties can get to the platform without using the stairs. They are promised a new wall when the emergency ends. Jeanne keeps the estimate in the kitchen drawer.
 
 **Spring 1917.** Aerial photographs replace the stationmaster's weekly count of empty wagons. In bad weather, the railway pays according to the previous clear photograph. On foggy days the same hundred wagons can be rented twice. A clerk learns to identify them by patches in their canvas roofs.
+
+**1914–18 · France holds.** German commanders demand French capitulation. France refuses. Repeated offensives and reprisals turn whole districts into a continuous battlefield. French infantry still hold the towns when the signs naming them have long since been burnt for fuel. Mercenary crews from the Americas find work on both sides of the line.
 
 **10 November 1918.** [Bellevoie](Prologue.md). Two loads of 63 children travel west on the same tickets. A driver crosses the lines three times. One set of officials needs him erased because he wore the wrong uniform. Another has filed a claim for his locomotive. Neither group knows what the other has done.
 
 ## 1918–19  /  The first peace
 
-**11 November, 11.00.** The firing stops. At Bellevoie a man lays the first two courses of the garden wall. That evening the railway asks him to leave a gap for the coal barrows.
+**11 November, 11.00.** The firing stops along the agreed lines. France accepts a cessation of fire and retains its government, its army and its claim to every occupied district. It never surrenders. At Bellevoie a man lays the first two courses of the garden wall. That evening the railway asks him to leave a gap for the coal barrows.
 
 **11 November, 22.40.** The invented Transit Annex lets armies retain loaded rolling stock until delivery. Empty wagons must return across the line within forty-eight hours. The clause is meant to get food moving before the border surveys are complete. No one specifies who may certify a delivery when the consignee has fled.
 
@@ -27,11 +41,13 @@ This is the writers' chronology. The town and every treaty, incident and politic
 
 **17 February.** Railway patrols acquire armed escorts. Soldiers registered as demobilised sign on with private carriers. They fly from their old fields in machines paid for by the same treasuries. A patrol fires on a crossing outside the zone covered by the ceasefire. The delegates agree the armistice still holds inside the zone. The next week every train is routed around it.
 
+**April 1919 · The punishment columns.** Berlin offers to spare the next district if its French garrison lays down arms. When the answer comes back, German artillery destroys the repaired bridges and the mills behind them. The French build crossings again. A single valley changes hands five times that spring. The sixth time, the men coming up the road have to ask which bank the village used to be on.
+
 **28 June.** In this history the proposed general settlement fails. Germany offers reciprocal inspections if the blockade is lifted first. The maritime delegates require deliveries before they lift it. Inland towns refuse to surrender their winter reserves to either inspection team. A ninety-day extension buys a harvest. No general peace is signed.
 
 ## 1920–22  /  A second chance
 
-**March 1920.** Harbour masters and dock unions agree to honour a common stamp on medicine, coal and grain. The stamp guarantees return of the wagon or ship. For a year it works. Insurers start financing escorts. A small port can now keep its food moving without asking a capital for ships.
+**March 1920.** Harbour masters and dock unions agree to honour a common stamp on medicine, coal and grain. The stamp guarantees return of the wagon or ship. For a year it works. Insurers take over the cost of escorts from merchants who have hired private crews since 1914. A small port can now keep its food moving without asking a capital for ships.
 
 **September 1921.** Delegates meet at the fictional Ostend Return Conference. Jeanne goes as a clerk. She has bought a blue dress because she expects dancing. The draft agreement cancels wartime shipping debts, returns the fleets to their owners and schedules the last escort flight for Christmas Eve.
 
@@ -45,7 +61,7 @@ This is the writers' chronology. The town and every treaty, incident and politic
 
 ## 1923–24  /  The war becomes permanent
 
-**February 1923.** American, Canadian, Mexican and South American carriers pool their insurance. Their governments form the Union. Canada transfers its escort payroll first. On a single Friday, pilots at one Newfoundland field report to Britannic and collect their wages from the Union.
+**February 1923 · The last British payroll.** The Union's carriers pool their overseas insurance. Britannic ends a long-running contract with a Canadian flying company. The men have been Union citizens throughout. Their final wages are still sitting in a British pay office when a rival employer offers them a crossing bonus. See [One Last Bag](Campaign.md).
 
 **July 1923.** Australia accepts a Union guarantee that replacement machinery will travel west even when the eastbound grain ships are empty. Melbourne opens a common engine exchange. A pilot in Chile can now claim a replacement for an engine lost in the Coral Sea. The British order book at the same works remains open until the last paid engine ships.
 
@@ -64,5 +80,7 @@ This is the writers' chronology. The town and every treaty, incident and politic
 ## Why people still call it one war
 
 The original armistice stopped the armies in their trenches. It left armed carriers operating across borders nobody had finished drawing. The ports built a working substitute. The proposed peace would have bankrupted the very crews keeping it running. By the time those crews acquired national backing, governments could expand their wars using an existing emergency budget. No second declaration was needed.
+
+France keeps fighting even where governments abroad have stopped paying for regular armies. Its battlefields sustain a trade in trained crews that began on the first day of the war. When a sponsor withdraws, the payroll can change hands before the men even move camp.
 
 Bellevoie did not cause a world war. It is the one place where the player can stand on a station platform and see the whole arrangement working.
