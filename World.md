@@ -18,9 +18,13 @@ The brass plates on the globe were fitted in 1936. Lift one and you can still re
 
 ## Union  /  The engine exchange
 
-**On the globe.** The United States, Canada, Mexico and the South American union share a dispatch system. Australia is their industrial partner and Pacific hub. A star punched through a crate label means another Union works must accept the part without its original receipt.
+**On the globe.** The United States and Canada conquered Mexico, Central America and South America during the Union Wars. The Union governs the Americas by 1914. Older national names survive in the workshops, in family loyalties and on the equipment. A Mexican workshop mark identifies the people who made an engine. It tells you nothing about how they feel about the flag flying over the works. Australia is their industrial partner and Pacific hub. A star punched through a crate label means another Union works must accept the part without its original receipt.
 
 **At home.** A Mexican freight auditor, Inés Varela, discovers that engines travel first class while their repair crews sleep in sheds. She adds the fitters to the inventory as a matched set of tools. Now the railway has to keep them in a dry compartment. The number stencilled onto their coach is the number on Otto's locomotive.
+
+**The Golden Age of Mercenaries.** The Union keeps its regular forces out of the overseas war. It sells machinery and allows private recruiting from the opening days of 1914. A port syndicate can hire a complete outfit with a pay clerk, an ambulance, a cook wagon and a few men who know how to put a railway bridge back together. By 1918 the most expensive flying companies bring their own ground crews. A pilot without a mechanic waits for parts on his own time.
+
+Tom Baird learned to fly under Nell on a Britannic contract. She thought he would stay. His copy of the agreement carries a pencilled note beside the clause on recovery of the dead. *Home means the town on the first page.* His last employer had brought his brother as far as the nearest Union port.
 
 **The bargain.** Melbourne will exchange an engine on the spot if the returning pilot brings the damaged one home. Tom Baird has to decide whether to leave a freight sling free for a wrecked engine or a stranded crew. An empty bench in the next hangar shows who he left behind.
 
@@ -52,6 +56,30 @@ The brass plates on the globe were fitted in 1936. Lift one and you can still re
 
 **Pilot voice.** Emil asks a question twice, changing one word. Ada is lavish with praise when somebody senior has done something particularly stupid.
 
+## France  /  No man's land
+
+**France never surrendered. And it was punished for it. Relentlessly.**
+
+The French Republic still issues orders. Its mayors still register births. Its army still draws pay. In some communes the mayor, the paymaster and the last platoon of infantry occupy the same cellar.
+
+German reprisals follow each refusal to capitulate. First the crossings go. Then the repair yards. Once the yards are gone the guns come back for the gangs working in the open. Across France, armies dig in on the wreckage of one another's lines. Britannic relief columns, German occupation troops, French regulars and contracted companies fight over a road whose surface is now six feet above the surrounding fields. Each army has laid a new road on the old one.
+
+**What the map must show.** The word FRANCE remains on the globe. A broken band runs through its contested districts. Zoom in and the front separates into three marks. Who holds the ground? Whose guns can reach the road? Who can fly there in daylight? A French village can have three different answers. The legend *no man's land* describes the battlefield. It does not extinguish the country.
+
+**Saint-Aubin-des-Ormes · fictional commune.** Marcel Roux brings aerial photographs home to his mother, Édith, the schoolmistress. She uses them to amend the register. One year he draws a circle around the school to help her find it.
+
+**ÉDITH**  You've put it in the wrong field.
+
+**MARCEL**  That's the well. There's the bend in the road.
+
+**ÉDITH**  I know where the building is, Marcel. We moved the school in March.
+
+*She takes his pencil and marks the mouth of a railway tunnel.*
+
+**ÉDITH**  Give that one to your artillery people. Last time they were very good about the hours.
+
+[Fly the French sector](Campaign.md) from any desk. Marcel's French commission survives every change of employer around him.
+
 ## The Levant  /  The borrowed field
 
 Use the Levant as the period theatre label for the region including present-day Israel and the Palestinian territories. Keep later state borders unsettled in this timeline. Coastal towns, inland councils, Jewish and Arab communities, labour groups and competing resistance organisations have interests that often cross the lines drawn abroad.
@@ -74,4 +102,4 @@ Britannic pays for harbour reports. The Union sends engines with exclusive servi
 
 ## Boundaries for the next writer
 
-The four prints are perspectives. Preserve individual nations inside them. Flying an occupation pilot never establishes that an occupied town consented. Leave the Free Squadrons as a possible later story. Phase I opens exactly four desks. France remains playable in the Bellevoie prologue. Its eventual political settlement is still undecided.
+The four prints are perspectives. Preserve individual nations inside them. Flying an occupation pilot never establishes that an occupied town consented. Leave the Free Squadrons as a possible later story. Phase I opens exactly four desks. France remains sovereign throughout the war. Fly Marcel at Bellevoie and return to French command through the shared front. A contract is a job available within the four collections. It creates no additional superpower.
