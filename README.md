@@ -1,2 +1,49 @@
-# The-Great-War-Lore
-The Great War • Alternate-history aviation campaign, world bible, scripts and visual development.
+# THE GREAT WAR
+### Phase I  ·  Wood and Wire  ·  1918–1924
+
+![An open-cockpit biplane shadows an evacuation train over the Bellevoie bridge](https://github.com/user-attachments/assets/2e6a0e95-044e-41ca-ad9a-11705f36cfaa)
+
+*Bellevoie, Belgium. Sunday, 10 November 1918. The white sheet means the coaches are carrying children. By noon, somebody has to tell the pilots what it means when the coaches are empty.*
+
+## The war in the projector
+
+In December 1936 a railway apprentice takes his mother to the pictures. He has waited through the same comedy four Saturdays running to get a good look at the train in the newsreel. Today he wants a second opinion.
+
+**LUC**  There. That's our house.
+
+**JEANNE**  That's the washhouse. We had a bit more house than that.
+
+The next day in the old film, the guns fall quiet. In the cinema eighteen years later, everybody still knows the order in which to leave the building in an air raid.
+
+## The collection
+
+| Read | What it settles |
+| --- | --- |
+| [01 · The last loaded wagon](Timeline.md) | Where history breaks, why peace fails twice and how one war spreads across the oceans |
+| [02 · Four prints of the same war](World.md) | The four playable powers, occupied territories, Australian industry and the Levant |
+| [03 · Children Travel Half Fare](Prologue.md) | The complete branching Bellevoie script, from the Palace to the return train |
+| [04 · Wood and Wire](Campaign.md) | Four opening commands, twelve dispatches, moving fronts, period aircraft and the last flight of Phase I |
+
+![Jeanne and Luc examine a film strip in the Palace projection booth](https://github.com/user-attachments/assets/2daa0f65-dd80-439d-a0c3-4a2013b14b4b)
+
+*The Palace, 1936. Albert lets them look through the trims while the comedy is on.*
+
+## Continuity desk  ·  Draft 0.1
+
+**Author's foundation.** One continuous Great War. Four starting affiliations. A rotating globe with dated departures, changing battle lines and higher rewards behind them. National workshops, historical and invented planes, overhead and side-scrolling flight. The 1930s monochrome print supplies the look throughout.
+
+**For review.** The dates of the alliances, the wagon agreement, the Maes family, the mission outcomes and all prototype names are story proposals. This is alternate history. The newsreels can lie. The chronology records what happened in the proposed world.
+
+**Where the player starts.** Select any of four film collections. Each begins with the shared prologue, which veteran players may skip. The collection determines whose command desk opens afterwards. A British pilot flying in 1918 has never heard the future name of the Union. A cinema patron in 1936 knows it well.
+
+**Where Phase I stops.** The last flight on 31 December 1924 opens a crate containing the first production drawing for the next phase. Nothing beyond the simple propeller era enters combat here.
+
+## Picture and sound
+
+These two AI-generated concept studies establish framing and light. They are fictional illustrations. Check aircraft geometry and the actual six train frames separately before production. On the bridge shot keep the white sheet readable through the steam. In the booth let the light fall on Jeanne's hands before her face. Use scratches that stay in one place for several seconds, a hair caught at the gate, a splice at the cutting. Keep sight marks, projectiles and subtitles clear. Offer a clean print.
+
+## Extending the archive
+
+Give each new scene a date, location, speaker, immediate want, visible consequence and a fact the speaker cannot yet know. Record the outcome if the player goes elsewhere. Preserve old mission IDs when editing. Update the chronology and affected scripts together. A conflicting account belongs in a named witness statement until the author settles it.
+
+Companion to [Birds of Prey](https://github.com/SnakeWard/birds-of-prey). This repository contains narrative and design material. Gameplay implementation lives separately.
