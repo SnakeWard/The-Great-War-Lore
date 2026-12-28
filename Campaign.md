@@ -2,7 +2,7 @@
 
 [Archive](README.md) · [Four commands](World.md) · [Bellevoie](Prologue.md)
 
-**Phase I · Flight design draft.** Four desks, twelve main dispatches, an optional three-sortie French front and one shared closing flight. A crew can finish a short campaign in four sorties after the prologue. The rotating globe lets the player change desks between windows. The film cans advance together.
+**Phase I · Flight design draft.** Choose a national desk or start independently with [the mechanic's ledger](Mercenaries.md). The ledger opens its own first week before joining the dated windows below. National play offers four desks, twelve main dispatches, an optional three-sortie French front and one shared closing flight. A crew can finish a short campaign in four sorties after the prologue. The rotating globe lets the player change desks between windows. The film cans advance together.
 
 ## What a pilot can hear
 
@@ -104,7 +104,7 @@ Select one print. Its date is the date on the film. The other incidents still ha
 
 ## The French front  /  The school road
 
-**Optional reel • Spring 1919 • All four collections.** Open the French photograph beside the globe at any time after Bellevoie. Fly as Marcel Roux or the hired crews attached to his sector. The sequence has its own clock. Returning to the command desk restores the date on the main timetable. The outcome stays on the French map. Skipping it leaves the road contested.
+**Optional reel • Spring 1919 • All five starts.** Open the French photograph beside the globe at any time after Bellevoie. Fly as Marcel Roux or the hired crews attached to his sector. The sequence has its own clock. Returning to the command desk restores the date on the main timetable. The outcome stays on the French map. Skipping it leaves the road contested.
 
 ### Taking a contract
 
@@ -167,7 +167,7 @@ The result card reports the crossing, the road, the sky and the roll call separa
 
 ## 31 December 1924  /  The unclaimed crate
 
-At a borrowed field near Haifa, four buyers have sent agents for the same consignment. The player flies the last selected service's local detachment. Time between the prints covers the transfer of paperwork by cable. No biplane crosses the world overnight.
+At a borrowed field near Haifa, four buyers have sent agents for the same consignment. National players fly the last selected service's local detachment. Independent players fly their own machine, shipped ahead under the landing committee's freight agreement. Their last client has no claim on the contents of the crate. Time between the prints covers the transfer of paperwork by cable. No biplane crosses the world overnight.
 
 **YUSUF**  Which of you signed for a locomotive?
 
