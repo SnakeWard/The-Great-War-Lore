@@ -1,0 +1,68 @@
+# 01  /  The last loaded wagon
+
+[Archive](README.md) · [The powers](World.md) · [Flight desk](Campaign.md)
+
+> **Minutes of the Bellevoie goods office, 12 November 1918**  
+> Mr Delcourt requests that the word *empty* be defined before the afternoon shift.
+
+This is the writers' chronology. The town and every treaty, incident and political settlement below are fictional. The armistice of 11 November 1918 is the historical hinge. Our invention is the transport annex signed later that day.
+
+## 1914–18  /  Before the halt
+
+**August 1914.** The Maes family lets the railway knock a hole through the garden wall so stretcher parties can get to the platform without using the stairs. They are promised a new wall when the emergency ends. Jeanne keeps the estimate in the kitchen drawer.
+
+**Spring 1917.** Aerial photographs replace the stationmaster's weekly count of empty wagons. In bad weather, the railway pays according to the previous clear photograph. On foggy days the same hundred wagons can be rented twice. A clerk learns to identify them by patches in their canvas roofs.
+
+**10 November 1918.** [Bellevoie](Prologue.md). Two loads of 63 children travel west on the same tickets. A driver crosses the lines three times. One set of officials needs him erased because he wore the wrong uniform. Another has filed a claim for his locomotive. Neither group knows what the other has done.
+
+## 1918–19  /  The first peace
+
+**11 November, 11.00.** The firing stops. At Bellevoie a man lays the first two courses of the garden wall. That evening the railway asks him to leave a gap for the coal barrows.
+
+**11 November, 22.40.** The invented Transit Annex lets armies retain loaded rolling stock until delivery. Empty wagons must return across the line within forty-eight hours. The clause is meant to get food moving before the border surveys are complete. No one specifies who may certify a delivery when the consignee has fled.
+
+**14 November.** A quartermaster outside Liège leaves a sack of oats in each of forty coal wagons. He needs the wagons for a hospital boiler on Friday. A mill across the line has been promised the same forty on Thursday. The mill sends its own engine. Both crews carry signed orders.
+
+**6 January 1919.** During a freeze, a municipal crew takes a siding by hand and brings home eleven wagons. A military patrol tries to recover them. The first death after the halt in this district is a pointsman's son, caught between buffers. Each government publishes a photograph of the boy. They use different surnames. One belongs to his stepfather.
+
+**17 February.** Railway patrols acquire armed escorts. Soldiers registered as demobilised sign on with private carriers. They fly from their old fields in machines paid for by the same treasuries. A patrol fires on a crossing outside the zone covered by the ceasefire. The delegates agree the armistice still holds inside the zone. The next week every train is routed around it.
+
+**28 June.** In this history the proposed general settlement fails. Germany offers reciprocal inspections if the blockade is lifted first. The maritime delegates require deliveries before they lift it. Inland towns refuse to surrender their winter reserves to either inspection team. A ninety-day extension buys a harvest. No general peace is signed.
+
+## 1920–22  /  A second chance
+
+**March 1920.** Harbour masters and dock unions agree to honour a common stamp on medicine, coal and grain. The stamp guarantees return of the wagon or ship. For a year it works. Insurers start financing escorts. A small port can now keep its food moving without asking a capital for ships.
+
+**September 1921.** Delegates meet at the fictional Ostend Return Conference. Jeanne goes as a clerk. She has bought a blue dress because she expects dancing. The draft agreement cancels wartime shipping debts, returns the fleets to their owners and schedules the last escort flight for Christmas Eve.
+
+**23 September.** The ports discover that cancellation includes the wages, death benefits and replacement vessels guaranteed under their stamp. None of the guarantee holders has a vote. The harbour delegates offer to settle for ten cents in the dollar if the families are paid first. The governments agree on the sum. They disagree over whose currency will back it.
+
+**24 December.** The first unescorted food convoy leaves on time. Insurers have withdrawn cover. A customs ship detains the lead freighter for an old debt. The following ships turn back. By morning three navies have dispatched escorts under incompatible orders. The conference never reconvenes.
+
+*Jeanne comes home in her blue dress. She has sold her travelling clothes to pay for the return ticket.*
+
+**1922.** Britannic takes charge of convoy clearances. Germany invades Poland in the east and requisitions occupied rail works. Polish crews move tools and records before the workshops change hands. Italy negotiates joint Mediterranean command with Berlin in exchange for coal and control of selected ports. Its pilots keep Italian markings. Former comrades now meet over the Alps with different employers.
+
+## 1923–24  /  The war becomes permanent
+
+**February 1923.** American, Canadian, Mexican and South American carriers pool their insurance. Their governments form the Union. Canada transfers its escort payroll first. On a single Friday, pilots at one Newfoundland field report to Britannic and collect their wages from the Union.
+
+**July 1923.** Australia accepts a Union guarantee that replacement machinery will travel west even when the eastbound grain ships are empty. Melbourne opens a common engine exchange. A pilot in Chile can now claim a replacement for an engine lost in the Coral Sea. The British order book at the same works remains open until the last paid engine ships.
+
+**May 1924.** Japanese forces control the principal Chinese ports and claim victory. Inland resistance continues. A provisional agreement trades Japanese shipping capacity for Soviet fuel and access to workshops. Moscow needs a secure eastern supply while German forces hold Poland. Tokyo needs rolling stock it cannot spare from the occupation. The two commands begin sharing a timetable years before they agree on a flag.
+
+**31 December 1924.** The four services each issue a new annual timetable. None contains a printed expiry date. The clerks at Bellevoie stop writing *temporary* on passes. In the last sortie of [Wood and Wire](Campaign.md), the player decides who receives the first drawing of a new wing.
+
+## Beyond the flight boundary  /  Reserved for later reels
+
+**1925–28.** Japan completes its territorial conquest of China in this alternate history. Local resistance networks survive. The eastern compact becomes the Soviet Republic. Germany occupies Spain and formalises its occupation administration over Italy while the Italian high command retains a joint Mediterranean role. The struggle for ports and fuel reaches the Levant. Exact borders remain open.
+
+**1929–35.** Each bloc carries its original wartime accounts forward to preserve claims against the others. Veterans waiting on final settlement age into the jobs their children expected to hold. New recruits swear the same emergency oath as their fathers.
+
+**December 1936.** Luc Maes opens his first railway pay envelope. His employer has deducted a fare incurred when he was an infant. The cinema across the street is showing the evacuation again.
+
+## Why people still call it one war
+
+The original armistice stopped the armies in their trenches. It left armed carriers operating across borders nobody had finished drawing. The ports built a working substitute. The proposed peace would have bankrupted the very crews keeping it running. By the time those crews acquired national backing, governments could expand their wars using an existing emergency budget. No second declaration was needed.
+
+Bellevoie did not cause a world war. It is the one place where the player can stand on a station platform and see the whole arrangement working.
