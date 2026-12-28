@@ -3,7 +3,7 @@
 
 [Archive](README.md) · [Timeline](Timeline.md) · [Continue to Phase I](Campaign.md)
 
-Recording draft 02 • Shared historical prologue. The four 1918 crews are available in every collection. National fittings earned here stay with the historical plane in archive replay. All four campaign desks open on equal terms.
+Recording draft 02 • Shared historical prologue. The four 1918 crews are available in every collection. National fittings earned here stay with the historical plane in archive replay. All four national desks and the independent ledger are available from the first launch.
 
 **The first plane to go down takes the roof off the Maes family washhouse.**
 
@@ -314,13 +314,25 @@ All times are Bellevoie station time. Pick one assignment per row. The unselecte
 
 **JEANNE**  They were going to wave it at an aeroplane, Luc. I wanted it seen.
 
-*Four film cans sit on the floor beside the rewinder. Each carries the same photograph pasted over a different shipping label. The camera drops to their level. The lid the player chose at the start is already loose.*
+*Four film cans sit on the floor beside the rewinder. Each carries the same photograph pasted over a different shipping label. The camera drops to their level. For a national start the chosen lid is already loose. For an independent start a black account book lies open underneath the scales.*
 
 **ALBERT**  You'll have to tell me which language you want.
 
 **LUC**  Which one's longest?
 
 *The four runtime stamps are identical. Albert gets out the kitchen scales.*
+
+**IF THE PLAYER CHOSE THE LEDGER** — *The scales rock. Albert slips the account book out from under the short foot. A folded strip of film falls from the binding.*
+
+**LUC**  Whose is that?
+
+**ALBERT**  Woman who used to mend the projector. She wanted to know what I did with the bits I cut out.
+
+**LUC**  What did you tell her?
+
+**ALBERT**  I told her she could have them against the bill.
+
+*Match the grease on Albert's thumb to the same mark beside an unpaid entry in 1919. Carry the Bellevoie clue into the ledger. If skipped, use the salvage invoice. Open the hangar instead of a national desk.*
 
 **CUT TO THE GLOBE.** Each print begins with the lead earned at the halt. Britain supplies a witness deposition, the Rhineland a camera strip or the Ardennes a salvage invoice. Pin the lead beside the selected service's first dispatch. A skipped prologue starts with the invoice. In all three cases the clue is the same duplicated engine number. The evidence changes who can authenticate it in the final mission.
 
