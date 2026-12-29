@@ -100,6 +100,12 @@ Melbourne tests a revised stand-off bracket on a Roughneck while a second indepe
 | 26 | Folding cargo cradle, Roughneck | Quicker unloading, one forward gun left in stores | A second crew must stow it after a muddy landing. A clean workshop demonstration earns no release. |
 | 31 | Return lamp, Wren B.2 | One more visible approach cue at dusk, paid for in battery life | Contrast a ship approach with a wet shore strip. A carrier-only clearance leaves the land kit unchanged. |
 
+## Missing equipment · The pirate trade
+
+When a private crew loses a numbered trial fit, mark its custody disputed and record the last witness. The Board can hold the affected release while another company repeats the check. It passes identification to the [Air Claims Registry](Air-Pirates.md). The registry handles bounties. An honest loss report still earns the agreed fee when supported by the required evidence.
+
+A recovery restores custody of that unit. It cannot erase a pattern another workshop has learned. A pirate copy never counts as the independent test needed for Union release. Keep the crew's names beside the serial even if the insurer only lists the machinery.
+
 ## The empty chair
 
 On later visits, a coat hung over the pilot’s chair means the examiner has gone to find a missing crew. The hearing waits. The company still gets its fitting money on Friday. If the player takes the recovery contract, the person they bring home may be the one who votes against their next machine.
