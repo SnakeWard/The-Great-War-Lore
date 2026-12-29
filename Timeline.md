@@ -81,6 +81,8 @@ The first Union atlas shows one border around the hemisphere. Inés Varela's sch
 
 **1925–28.** Japan completes its territorial conquest of China in this alternate history. Local resistance networks survive. The eastern compact becomes the Soviet Republic. Germany occupies Spain and formalises its occupation administration over Italy while the Italian high command retains a joint Mediterranean role. The struggle for ports and fuel reaches the Levant. Exact borders remain open.
 
+**6 March 1926 · Proposed lodge reel.** In Ilova a pilot comes to sign for a dead rigger’s wages. The rigger is upstairs eating his lunch. [Cities of Ill Repute](Underworld.md) follows the money back to the wartime lodges that control access to the underground markets.
+
 **1929–35.** Each bloc carries its original wartime accounts forward to preserve claims against the others. Veterans waiting on final settlement age into the jobs their children expected to hold. New recruits swear the same emergency oath as their fathers.
 
 **December 1936.** Luc Maes opens his first railway pay envelope. His employer has deducted a fare incurred when he was an infant. The cinema across the street is showing the evacuation again.
