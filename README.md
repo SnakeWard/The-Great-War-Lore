@@ -27,12 +27,14 @@ The next day in the old film, the guns fall quiet. In the cinema eighteen years 
 | [06 · The aircraft register](Aircraft.md) | Eleven historical biplanes, service records, flight tests and proposed campaign unlocks |
 | [07 · The Flying Fields](Airships.md) | Six armed airship carriers, mobile bases, fighter wings and the postman who found Field No. 9 |
 | [08 · The recognition book](Recognition.md) | Seven airship classes, four biplanes and the first sighting of Janus |
+| [09 · The biplane line](Biplanes.md) | Illustrated register of eleven service types and eight workshop designs, with game ratings |
+| [10 · The Mercenary Review Board](Review-Board.md) | How companies test equipment and the Union decides what reaches its squadrons |
 
 ![Jeanne and Luc examine a film strip in the Palace projection booth](https://github.com/user-attachments/assets/2daa0f65-dd80-439d-a0c3-4a2013b14b4b)
 
 *The Palace, 1936. Albert lets them look through the trims while the comedy is on.*
 
-## Continuity desk  ·  Draft 0.6
+## Continuity desk  ·  Draft 0.7
 
 **Author's foundation.** One continuous Great War. Four national commands and a fifth independent mercenary start. A rotating globe with dated departures, changing battle lines and higher rewards behind them. Giant fighter-carrying airships serve as mobile forward bases from the biplane era. National workshops, historical and invented planes, overhead and side-scrolling flight. The 1930s monochrome print supplies the look throughout.
 
