@@ -133,6 +133,108 @@ Agnes borrowed against the back pay to bring the family. Bell thinks the company
 
 **AGNES**  Sit down, Mam. We’ll go through them one at a time.
 
+## What you hear in the lodges · Proposed incidental scenes
+
+### Ostend · 23 September 1921 · After the evening adjournment
+
+*Jeanne has come downstairs in her blue dress. In the ballroom a man is on his knees looking under the piano.*
+
+**JEANNE**  Have you lost something?
+
+**PIANIST**  Little brass wheel. Would you lift your end a fraction?
+
+*She does. He fits the castor back into its socket. Together they roll the piano up against the wall.*
+
+**JEANNE**  I take it we shan’t be dancing.
+
+**PIANIST**  I offered them half their money back. Fellow said leave it on account.
+
+**JEANNE**  Well, they might get it settled tomorrow.
+
+**PIANIST**  That’s what I said. He wanted to know if the boy played.
+
+*On the platform a small boy is making a cigarette out of a strip of sheet music.*
+
+**PIANIST**  I told him he’d have to give us a few years.
+
+*If the player takes the evening departure, cut straight to the station. The band keeps the booking either way.*
+
+### Santa Amélia · Thursday, 18 June 1931 · Above the dog track
+
+*Between races. The lodge porter is trying to get an old shipping correspondent called Dora Finch a chair near the wireless. The loudspeaker downstairs has just given out the wrong winner.*
+
+**DORA**  You ever hear of the Order of the Perpetual Ledger?
+
+**PORTER**  Is that a horse?
+
+**DORA**  People who kept the ships running. Bankers, insurance men. Half the people who made the guns and a fair few who ordered them. There was a time you couldn’t get a cargo of flour across the Channel without somebody in that crowd putting up the money.
+
+**PORTER**  Well, good for them.
+
+**DORA**  Yes. It was.
+
+*He finds her a chair. She holds on to his sleeve while she sits.*
+
+**DORA**  I spent most of this winter trying to work out what a day’s fighting costs those gentlemen. Last Tuesday I did it the other way round.
+
+**PORTER**  What’s a day’s peace cost them?
+
+**DORA**  Some of them? Everything they own.
+
+*The announcer corrects the result. The porter looks down at the two halves of his ticket.*
+
+**DORA**  I’ve got ten minutes on the wireless at a quarter past eight. I’m going to give you a name.
+
+*At eight twenty the station is still taking requests for the hospital appeal. The porter gets his winnings after a considerable argument. He puts half aside for Dora. She never comes back for it.*
+
+*Stay for the broadcast and miss the last auction flight, or take the flight and hear the hospital programme in the buyer’s office. If the player never visits Santa Amélia, let the evening pass without a bulletin.*
+
+### Keel Town · 2 February 1934 · Last lift
+
+*The lift boy has heard a particularly good one from a passenger. He wants the night fitter to ask him how it ends.*
+
+**LIFT BOY**  Ever hear of the Third Eye Sons?
+
+**FITTER**  Go on, then.
+
+**LIFT BOY**  My father’s one.
+
+**FITTER**  How’d you find that out?
+
+**LIFT BOY**  Mum says he can walk through any port in the world and nobody ever sees him.
+
+**FITTER**  Mine could do that. Especially on payday.
+
+*The boy laughs first. The fitter gives him the last of his tobacco. If the player takes the stairs, the doors close before the fitter answers.*
+
+### The Palace · December 1936 · Before the feature
+
+*The relief pianist is trying to get a cigarette paper to stick. Jeanne has been studying his face in the mirror above the piano.*
+
+**JEANNE**  Did your father play the hotels at Ostend?
+
+**PIANIST**  All along the coast. Did you know Dad?
+
+**JEANNE**  We moved a piano together once.
+
+*He offers her a cigarette. She declines.*
+
+**JEANNE**  I think he owed me a dance.
+
+**PIANIST**  Well, if it was the peace conference, I owe you one too. I took over all his engagements when he died.
+
+**JEANNE**  You’ve still got that one?
+
+**PIANIST**  Oh, they pay me a little every year to keep Christmas Eve free.
+
+*Luc comes back with the tickets. The pianist asks Jeanne what she’d like. She gives Luc her handbag.*
+
+*If the Ostend scene was skipped, open on Luc holding the handbag and his mother dancing. Let the player enjoy the whole dance.*
+
+### Continuity
+
+Keep these moments off the mission tally. The names belong to conversation. Leave them out of the faction menu, the warrants and the end credits. No cutaway to explain the missed broadcast. The [Ostend settlement](Timeline.md) still fails for the reasons the delegates gave. A player can hear all four scenes and reasonably disagree with a friend about what happened.
+
 ## Historical references
 
 - [Municipality of Loures, 4 de Outubro, 2021](https://app1.cm-loures.pt/turismocemiterial/wp-content/uploads/AF_Brochura_4Outubro_2021__A5.pdf) · Portuguese Republican movement and the Carbonária.
