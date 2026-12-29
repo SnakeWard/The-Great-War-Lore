@@ -27,6 +27,8 @@ The first Union atlas shows one border around the hemisphere. Inés Varela's sch
 
 **1914–18 · France holds.** German commanders demand French capitulation. France refuses. Repeated offensives and reprisals turn whole districts into a continuous battlefield. French infantry still hold the towns when the signs naming them have long since been burnt for fuel. Mercenary crews from the Americas find work on both sides of the line.
 
+**1917–October 1918 · The flying fields.** French engineers keep a machine shop aboard its transport airship as German shelling consumes one repair field after another. German and Britannic yards develop giant rigid carriers with external fighter cradles. The first wings launch in the air and land on the ground. In October, a postman with a bicycle delivers a registered letter to [Field No. 9](Airships.md).
+
 **10 November 1918.** [Bellevoie](Prologue.md). Two loads of 63 children travel west on the same tickets. A driver crosses the lines three times. One set of officials needs him erased because he wore the wrong uniform. Another has filed a claim for his locomotive. Neither group knows what the other has done.
 
 ## 1918–19  /  The first peace
@@ -42,6 +44,8 @@ The first Union atlas shows one border around the hemisphere. Inés Varela's sch
 **17 February.** Railway patrols acquire armed escorts. Soldiers registered as demobilised sign on with private carriers. They fly from their old fields in machines paid for by the same treasuries. A patrol fires on a crossing outside the zone covered by the ceasefire. The delegates agree the armistice still holds inside the zone. The next week every train is routed around it.
 
 **April 1919 · The punishment columns.** Berlin offers to spare the next district if its French garrison lays down arms. When the answer comes back, German artillery destroys the repaired bridges and the mills behind them. The French build crossings again. A single valley changes hands five times that spring. The sixth time, the men coming up the road have to ask which bank the village used to be on.
+
+**Spring 1919.** The French airship La Veilleuse takes casualties out of the disputed school district. The wagon shortage leaves fighter detachments stranded hundreds of miles from their ships. Recovery trials begin over sheltered water. By 1921 the first trained crews can recover a flight over land.
 
 **28 June.** In this history the proposed general settlement fails. Germany offers reciprocal inspections if the blockade is lifted first. The maritime delegates require deliveries before they lift it. Inland towns refuse to surrender their winter reserves to either inspection team. A ninety-day extension buys a harvest. No general peace is signed.
 
