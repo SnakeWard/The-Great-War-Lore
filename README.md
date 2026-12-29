@@ -30,6 +30,7 @@ The next day in the old film, the guns fall quiet. In the cinema eighteen years 
 | [09 · The biplane line](Biplanes.md) | Illustrated register of eleven service types and eight workshop designs, with game ratings |
 | [10 · The Mercenary Review Board](Review-Board.md) | How companies test equipment and the Union decides what reaches its squadrons |
 | [11 · The Air Pirate Era](Air-Pirates.md) | Sixth start, chapter territories, Air Marshaled companies, registered bounties and a stolen technology tree |
+| [12 · Cities of Ill Repute](Underworld.md) | Secret societies, three lodge-controlled markets and a dead man watching his own funeral |
 
 ![Jeanne and Luc examine a film strip in the Palace projection booth](https://github.com/user-attachments/assets/2daa0f65-dd80-439d-a0c3-4a2013b14b4b)
 
