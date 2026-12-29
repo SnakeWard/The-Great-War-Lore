@@ -129,6 +129,12 @@ Thread the gap between two observation balloons and land on the towpath. A pursu
 - **Reputation.** Clients remember promises. Bring people back and the railway offers passenger work. Deliver readable plates and adjusters offer investigations. The duplicate contact print opens an extra conversation with Jeanne. It cannot identify Otto by itself.
 - **The last crate.** At Haifa the landing committee pays freight on the Wren. Give the drawing to a chosen workshop for a test invitation or lodge it with the independent mechanics. Neither outcome cancels a debt.
 
+## After the crate · Air Marshaled
+
+Carry the company name, its unpaid bills and the crew list into [the Air Pirate Era](Air-Pirates.md). The registrar offers a paid recovery, a named ace or an entire chapter warrant. Only the company that signs is Air Marshaled. A pilot may walk away and take ordinary work instead. A trial fitter can identify the equipment even when the bounty office refuses to cover the person who brought it out.
+
+**ROSE**  Keep the receipt for the boots. I'm putting them down as a company expense.
+
 ## The Palace · 1936
 
 *Luc finds a receipt tucked into the binding. The projector is still clattering away beside them.*
