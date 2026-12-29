@@ -3,7 +3,7 @@
 
 [Archive](README.md) · [Timeline](Timeline.md) · [Continue to Phase I](Campaign.md)
 
-Recording draft 02 • Shared historical prologue. The four 1918 crews are available in every collection. National fittings earned here stay with the historical plane in archive replay. All four national desks and the independent ledger are available from the first launch.
+Recording draft 02 • Shared historical prologue. The four 1918 crews are available in every collection. National fittings earned here stay with the historical plane in archive replay. All four national desks, the independent ledger and the pirate's brass check are available from the first launch. The sixth choice views this reel as archive footage and then jumps to the middle war.
 
 **The first plane to go down takes the roof off the Maes family washhouse.**
 
@@ -321,6 +321,8 @@ All times are Bellevoie station time. Pick one assignment per row. The unselecte
 **LUC**  Which one's longest?
 
 *The four runtime stamps are identical. Albert gets out the kitchen scales.*
+
+**IF THE PLAYER CHOSE THE BRASS CHECK** — *Luc catches the brass disc as it rolls off the counter. Albert catches his wrist.* Continue at [The seat at the end of the bar](Air-Pirates.md). Keep any Bellevoie evidence in the archive. Open the auction with the same company debts and aircraft title whether the prologue was played or skipped. The pirate owes the house. Rose's accounts remain separate.
 
 **IF THE PLAYER CHOSE THE LEDGER** — *The scales rock. Albert slips the account book out from under the short foot. A folded strip of film falls from the binding.*
 
