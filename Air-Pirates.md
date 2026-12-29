@@ -27,7 +27,7 @@
 
 ## The auction · A disused mail field in the outer Azores, 1925
 
-*Hangar doors stand open to the Atlantic. It is raining in a narrow strip down the centre of the building. The auctioneer has arranged his tables accordingly.*
+*Hangar doors stand open to the Atlantic. The morning sale begins at six. It is raining in a narrow strip down the centre of the building. The auctioneer has arranged his tables accordingly.*
 
 **AUCTIONEER**  Lot forty. Pair of flying boots. Left one’s a nine, right one’s an eight.
 
@@ -35,7 +35,7 @@
 
 **AUCTIONEER**  Wait till his brother comes in.
 
-*A laugh. The proprietor pours two fingers into a glass and leaves it in front of the empty stool.*
+*A laugh. Nobody bids. The auctioneer marks the boots for the evening sale. The proprietor pours two fingers into a glass and leaves it in front of the empty stool.*
 
 **AUCTIONEER**  Forty-one. One French Nieuport. Twenty-eight model. Engine turns. Papers went through the wash.
 
@@ -64,6 +64,8 @@
 ### The first flight · AP01 · Paid for twice
 
 Your first machine is a worn Nieuport 28, U01 in the service register. The house holds title. You have two cash, one paid tank, no mechanic of your own and a provisional place in the Last Orders. On your jacket there is a bare oval where somebody unpicked a previous employer’s name. Choose what goes in the old pay book. Deserter, draft dodger, dismissed fitter or convicted thief. One former acquaintance recognises you later. No selection excuses what the player does next.
+
+*Sunday buys the Nieuport out of the sale and adds the price to the house book. At eight, you take off in the very machine you landed in yesterday.*
 
 **Overhead.** Follow the first mail run out. There are three aeroplanes below. A company escort has turned back with a sick engine. Its pilot is limping home alone. The other two aircraft carry the payroll.
 
@@ -131,7 +133,7 @@ In the proposed **Air Claims Registry**, insurers, employers and local authoriti
 
 ### AM01 · His boots are still here
 
-*The mercenary version begins at the same auction. Rose has come with a registered claim. The player can reach this reel independently of a pirate save.*
+*The evening sale, six o’clock. The morning’s unsold lots go round again. Rose has come with a registered claim. The player can reach this reel independently of a pirate save.*
 
 **AUCTIONEER**  Nine on the left. Eight on the right.
 
@@ -148,6 +150,10 @@ In the proposed **Air Claims Registry**, insurers, employers and local authoriti
 *She turns the left boot over. There is a new half sole on it.*
 
 **ROSE**  I paid for that on Monday.
+
+*The proprietor hands her the pawn ticket. One bed for one night. Redeem by six in the morning. Below it the proprietor has pencilled an extension after the first sale. “Till noon. Gone out in his carpet slippers.”*
+
+**ROSE**  He reckoned he'd be back for lunch.
 
 *The clerk presents the recovery warrant. It lists the lamp, its case and two spare bulbs.*
 
