@@ -29,14 +29,15 @@ The next day in the old film, the guns fall quiet. In the cinema eighteen years 
 | [08 · The recognition book](Recognition.md) | Seven airship classes, four biplanes and the first sighting of Janus |
 | [09 · The biplane line](Biplanes.md) | Illustrated register of eleven service types and eight workshop designs, with game ratings |
 | [10 · The Mercenary Review Board](Review-Board.md) | How companies test equipment and the Union decides what reaches its squadrons |
+| [11 · The Air Pirate Era](Air-Pirates.md) | Sixth start, chapter territories, Air Marshaled companies, registered bounties and a stolen technology tree |
 
 ![Jeanne and Luc examine a film strip in the Palace projection booth](https://github.com/user-attachments/assets/2daa0f65-dd80-439d-a0c3-4a2013b14b4b)
 
 *The Palace, 1936. Albert lets them look through the trims while the comedy is on.*
 
-## Continuity desk  ·  Draft 0.7
+## Continuity desk  ·  Draft 0.8
 
-**Author's foundation.** One continuous Great War. Four national commands and a fifth independent mercenary start. A rotating globe with dated departures, changing battle lines and higher rewards behind them. Giant fighter-carrying airships serve as mobile forward bases from the biplane era. National workshops, historical and invented planes, overhead and side-scrolling flight. The 1930s monochrome print supplies the look throughout.
+**Author's foundation.** One continuous Great War. Six starting paths. Four national commands, an independent mercenary company and an air pirate chapter. A rotating globe with dated departures, changing battle lines and higher rewards behind them. Giant fighter-carrying airships serve as mobile forward bases from the biplane era. National workshops, historical and invented planes, overhead and side-scrolling flight. The 1930s monochrome print supplies the look throughout.
 
 **The Union Wars precede the Great War.** Canada joins the United States early. Together they conquer Mexico and continue south until the Union controls the Americas. Isolation abroad leaves experienced crews free for hire. The Golden Age of Mercenaries begins with the first fighting in 1914.
 
@@ -44,9 +45,9 @@ The next day in the old film, the guns fall quiet. In the cinema eighteen years 
 
 **For review.** The exact dates of the Union Wars, the wagon agreement, the Maes family, the mission outcomes and all prototype names are story proposals. This is alternate history. The newsreels can lie. The chronology records what happened in the proposed world.
 
-**Where the player starts.** Choose one of four film cans or open the mechanic's account book. All five share the skippable Bellevoie prologue. The ledger opens a rented hangar with a secondhand biplane, one mechanic and debts due on Friday. In 1918 a British pilot may know a Union flyer by the name of his company. By 1936 she might have fought both beside him and against him.
+**Where the player starts.** Choose one of four film cans, open the mechanic's account book or take the brass check. All six can view or skip Bellevoie. The check opens the pirate auction in the proposed middle-war year of 1925. No prior campaign clear is required. The ledger opens a rented hangar with a secondhand biplane, one mechanic and debts due on Friday. In 1918 a British pilot may know a Union flyer by the name of his company. By 1936 she might have fought both beside him and against him.
 
-**Where Phase I stops.** The last flight on 31 December 1924 opens a crate containing the first production drawing for the next phase. Nothing beyond the simple propeller era enters combat here.
+**Where Phase I stops.** The last flight on 31 December 1924 opens a crate containing the first production drawing for the next phase. Nothing beyond the simple propeller era enters combat here. The Air Pirate Era opens its own later timetable. A returning mercenary can take an Air Marshal commission there.
 
 ## Picture and sound
 
