@@ -73,7 +73,11 @@ The first Union atlas shows one border around the hemisphere. Inés Varela's sch
 
 **31 December 1924.** The four services each issue a new annual timetable. None contains a printed expiry date. The clerks at Bellevoie stop writing *temporary* on passes. In the last sortie of [Wood and Wire](Campaign.md), the player decides who receives the first drawing of a new wing.
 
-## Beyond the flight boundary  /  Reserved for later reels
+## Beyond the flight boundary  /  The middle war
+
+**1925 · The Air Pirate Era opens.** A flying company loses a trial instrument and a pilot. Its insurer offers a reward for the instrument. The mechanic goes looking for the pilot. [Two accounts of the same auction](Air-Pirates.md) open the pirate and Air Marshal routes. The date marks the first pirate reel. Independent raiders were already flying before organised chapters took over the quiet mail fields.
+
+**Following seasons.** Chapters concentrate along isolated routes outside the heaviest fighting. The registered bounty trade turns mercenary outfits into temporary air marshals. Stolen prototypes reach illegal workshops before some Union squadrons have seen the equipment. A new trial can change the price of a pilot's head in a port half a world away.
 
 **1925–28.** Japan completes its territorial conquest of China in this alternate history. Local resistance networks survive. The eastern compact becomes the Soviet Republic. Germany occupies Spain and formalises its occupation administration over Italy while the Italian high command retains a joint Mediterranean role. The struggle for ports and fuel reaches the Levant. Exact borders remain open.
 
