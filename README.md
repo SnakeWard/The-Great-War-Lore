@@ -36,6 +36,7 @@ The next day in the old film, the guns fall quiet. In the cinema eighteen years 
 | [15 · Aces of the Great War](Ace-Register.md) | Ten national postings, six mercenary companies and eight illustrated warrants · [Original faction cast](Aces.md) |
 | [16 · The fare back](Rivalries.md) | Persistent ace rivalries, changing employers and a sixpenny debt carried from 1919 to 1932 |
 | [17 · Two engines and a seat in the middle](Multi-Hull.md) | Forktail twin-hull biplane, Three Counties heavy triplane and a Melbourne proving flight |
+| [18 · The Leviathan hunters](Leviathan-Hunters.md) | Four national aircraft families and command flights against Eisenkrone and Janus |
 
 ![Jeanne and Luc examine a film strip in the Palace projection booth](https://github.com/user-attachments/assets/2daa0f65-dd80-439d-a0c3-4a2013b14b4b)
 
