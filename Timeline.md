@@ -85,6 +85,8 @@ The first Union atlas shows one border around the hemisphere. Inés Varela's sch
 
 **1929–35.** Each bloc carries its original wartime accounts forward to preserve claims against the others. Veterans waiting on final settlement age into the jobs their children expected to hold. New recruits swear the same emergency oath as their fathers.
 
+**1928–35 · Proposed heavy flight programme.** Four workshops field twin-hull outriders, three-hull fighting flights and finally land-based command gunships. [The Leviathan hunters](Leviathan-Hunters.md) offers two optional operations on 16 October 1934 and 9 May 1935. Use each carrier’s recorded availability. The train and packet outcomes depend on the campaign.
+
 **December 1936.** Luc Maes opens his first railway pay envelope. His employer has deducted a fare incurred when he was an infant. The cinema across the street is showing the evacuation again.
 
 ## Optional pilot chronology · [The fare back](Rivalries.md)
