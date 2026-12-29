@@ -4,6 +4,8 @@
 
 **Phase I · Flight design draft.** Choose a national desk or start independently with [the mechanic's ledger](Mercenaries.md). The ledger opens its own first week before joining the dated windows below. National play offers four desks, twelve main dispatches, an optional three-sortie French front and one shared closing flight. A crew can finish a short campaign in four sorties after the prologue. The rotating globe lets the player change desks between windows. The film cans advance together.
 
+**Optional returning aces.** [The fare back](Rivalries.md) adds coastal jobs after B1 and alongside B2. Record who actually flew each dispatch when changing desks. Only the same pilot carries a personal debt across employers. The optional jobs leave the four-sortie route and the December 1924 close intact.
+
 ## What a pilot can hear
 
 At the field, an engine being swung by hand, followed by a shouted complaint from the man who swung it. In the air, wind, the engine and the change of pitch as a second machine pulls alongside. Orders arrive by cloth panel, hand signal, a wing dipped towards a landmark or a weighted note dropped on the field. Give the player a small illustrated signal card on the kneeboard. No continuous radio chatter.
