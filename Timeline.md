@@ -87,6 +87,14 @@ The first Union atlas shows one border around the hemisphere. Inés Varela's sch
 
 **December 1936.** Luc Maes opens his first railway pay envelope. His employer has deducted a fare incurred when he was an infant. The cinema across the street is showing the evacuation again.
 
+## Optional pilot chronology · [The fare back](Rivalries.md)
+
+These are opportunities in the proposed rivalry reels. Record only outcomes that happened in the current campaign.
+
+- **February 1919 and February 1923.** A beach landing at Dover can leave Elsie Harker owing a pilot sixpence. The next Channel payroll flight tests which face, aircraft or signal she remembers.
+- **1925–27.** Dover renewals, a Lisbon offer and a possible change from Camel to Bristol determine where Harker works. In Guiana the Mudlarks’ hoist dispute can carry into A27. In Dakar a spare ticket puts Diop and Venn on opposite sides of A36.
+- **1930 and Christmas Eve 1932.** A new client can put Diop on the player’s wing. A debt at the packet office can bring a mechanic home early. Check each pilot’s whereabouts and survival before playing either meeting.
+
 ## Why people still call it one war
 
 The original armistice stopped the armies in their trenches. It left armed carriers operating across borders nobody had finished drawing. The ports built a working substitute. The proposed peace would have bankrupted the very crews keeping it running. By the time those crews acquired national backing, governments could expand their wars using an existing emergency budget. No second declaration was needed.
