@@ -6,7 +6,7 @@
 
 ## One wing and three
 
-![Top row, Eindecker and Bristol. Lower row, Sopwith and Fokker triplanes.](https://github.com/user-attachments/assets/c02ae20a-09f5-4987-9a81-f3a82046d821)
+![Top row, Eindecker and Bristol. Lower row, Sopwith and Fokker triplanes.](https://github.com/user-attachments/assets/188975b4-ea4d-4792-853c-934e93d1b6ed)
 
 *Read left to right, top row first. These four single-seat fighters saw service. Speeds are representative maxima in mph. Assignments and flight behaviour below are campaign proposals.*
 
