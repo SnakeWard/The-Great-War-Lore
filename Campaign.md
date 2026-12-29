@@ -23,13 +23,13 @@ The archive offers four national historical starters for Bellevoie. The desks be
 | Soviet Republic | K-12 Dragonfly | Quick roll, fragile landing gear | Winter runners trade hard-surface braking for snow access | Winter Wolf, sturdy observation biplane with a rear gun |
 | German Occupations | Adler D.X | Strong climb, sluggish at low speed | Auxiliary tank extends range one sector at the expense of turn rate | Rondone C.3, Italian short-field courier with a single high wing |
 
-Available equipment includes fixed machine guns, a manually operated rear gun on two-seaters, camera plates, small gravity bombs, flares, a compass, spare fuel, fabric patches and field tools. The simplest monoplane is a sidegrade. Keep jets, guided weapons, radar displays, giant airborne carriers and electrical weapons outside this phase.
+Available equipment includes fixed machine guns, a manually operated rear gun on two-seaters, camera plates, small gravity bombs, flares, a compass, spare fuel, fabric patches and field tools. The simplest monoplane is a sidegrade. Giant rigid airships are central to Phase I. [The Flying Fields](Airships.md) gives the launch and recovery rules, six ships and four encounters. In 1918, release rigged fighters from external cradles and land them ashore. Later ships can take them back aboard. Keep jets, guided weapons, radar displays and electrical weapons outside this phase.
 
 ## Reading the globe
 
 Rotate to a front, then lower the lens to show neighbouring sectors. Mark friendly strips with an open ring, enemy control with hatching and an unresolved boundary with a broken line. Show a dashed return leg before launch. A pilot can cross a frontline without capturing every sector.
 
-**Depth** counts consecutive hostile sectors on the shortest open route in from the friendly edge. A friendly or disputed destination is depth zero. A mission's outbound distance from the selected strip must be within the frame's return-safe allowance. A stock machine has three sectors each way including reserve. A range fitting adds one. A known stop that agrees to refuel the player becomes another launch point. Show out-of-range offers with the nearest recovery option.
+**Depth** counts consecutive hostile sectors on the shortest open route in from the friendly edge. A friendly or disputed destination is depth zero. A mission's outbound distance from the selected strip must be within the frame's return-safe allowance. A stock machine has three sectors each way including reserve. A range fitting adds one. A known stop that agrees to refuel the player becomes another launch point. Show out-of-range offers with the nearest recovery option. A flying field changes the start and end of a route while ground control determines enemy depth. Check the carrier's timed position on both legs and mark a diversion field before launch.
 
 | Depth | Typical change | National marks on first clear |
 | --- | --- | --- |
@@ -123,6 +123,8 @@ With all three plates, French gunners lift their fire before the children leave 
 French infantry hold the near bank. German guns cover the causeway. Two French tanks nose out under smoke while engineers bring up timber. The player's aircraft cannot occupy the far bank. Keep the observation plane off the engineers or draw the escort away from the ammunition lorries. A tank reaching the bridge pins the defenders long enough for infantry to cross. Without the timber the tanks stop at the water. Without ammunition the infantry fall back at dusk.
 
 On the map, move the infantry flag when the men cross. Keep the artillery hatching until the hostile observation post loses sight of the road. Leave the sky contested until the last enemy patrol breaks away. Show each change as it happens.
+
+**Airship overlay.** If La Veilleuse is on station, resolve A02 before dismissal. The ward takes the wounded off the train, freeing the last carriage for tools and crew, but the player loses the replacement escort. Keeping the flight instead gives the player cover through the cutting and leaves the carriage decision intact. A reserved commune ambulance remains available for the crew.
 
 ### F3 · The dismissal · 15.40 · Overhead into profile · Depth 0–2
 
