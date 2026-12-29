@@ -111,6 +111,88 @@ Sunday has the words painted above the bar where every young pilot can read them
 
 **Rank.** Prospect → full colours → flight captain → chapter chief. A share buys a vote. A daring job earns standing when somebody lives to tell it. Fail the crew and another pilot can spend that standing against you. A rich pilot with no friends can lose a fleet in one meeting.
 
+## Crossbones and Black Flag
+
+### Crossbones · Keepers of the Pirate Code
+
+The crème de la crème of the pirate chapters. Aces, most of them, and often the very people a government has spent years and a considerable sum trying to hang.
+
+When that government needs to speak to a pirate territory and daren’t send one of its own, it hires a member of Crossbones to make the approach. A minister can ask for a meeting. It takes somebody Sunday knows to get her to come out onto the field.
+
+Crossbones have a reputation for keeping the Pirate Code. They’re ruthless enough to enforce it and measured enough that both parties will risk sitting down with them.
+
+### Black Flag · High Skies Treason
+
+Extremists. The worst of the worst.
+
+**They leave no witnesses. EVER.**
+
+Everything Black Flag undertakes amounts to High Skies Treason in one form or another. Plenty of their members carry enormous Death Bounties. Among Black Flag those figures are a badge of pride.
+
+### Proposed campaign rules · Two ways into the same territory
+
+Both groups can appear in any of the five regions. A Crossbones ace keeps the colours of the house they came up in. A Black Flag flight can turn up wherever a chapter has something worth taking, including a paying passenger under guarantee.
+
+**One article of the Code.** *If you give a man the field, you owe him the take-off.*
+
+The guarantee covers the named visitor from wheels down to wheels up. A chief who breaks it loses access to Crossbones introductions. The ace who vouched for the field can collect the price of the broken guarantee out of the chief’s next auction. The chapter still gets its share. Sunday once had to sit through a whole winter sale and watch her cut go to a man who’d shot her brother.
+
+An introduction buys a hearing. Either side can refuse terms. An outstanding warrant stays on the books, and a company waiting beyond the field may still be Air Marshaled for it.
+
+**Death Bounty · D09.** The port posts 90 cash on Black Flag ace Edwin “Tuppence” Pike. Settlement requires confirmation of Pike’s death and identity by the Registry. A missing aircraft, a painted name or a chapter’s word won’t do. The ordinary deposit, commission and single-payment rules apply. A14 still requires Sunday alive.
+
+Black Flag can be identified without a surviving eyewitness. Pike signs his own claims and sends them to the papers. When a compositor dropped the zero off his bounty, Pike paid for a correction in every edition that had carried it.
+
+### AP02 · The return fare
+
+*Proposed reel. Outer Azores. Last Orders still holds the field. A Britannic port official has hired Ada Venn, a Crossbones ace who learned to fly here, to ask Sunday for the use of her strip. A mail tender is taking water. There are sixteen passengers aboard. The tender can put them ashore in two flights.*
+
+*Sunday has a pencil behind each ear. Ada takes one and draws a line through an item on the bill.*
+
+**SUNDAY**  What’s wrong with the return fare?
+
+**ADA**  They’re staying here.
+
+**SUNDAY**  And what’s he doing?
+
+*She taps the pilot’s name. Ada puts the charge back.*
+
+**ADA**  You’ll give him the field both trips?
+
+**SUNDAY**  I will.
+
+*The wireless boy brings in a slip. Sunday reads it and starts counting the people coming in through the hangar door. Eight. The pilot makes nine.*
+
+**SUNDAY**  Get him some petrol.
+
+**ADA**  He’s got plenty.
+
+**SUNDAY**  Then get him a cup of tea. Keep him here a minute.
+
+*She passes Ada the slip. A shore station has relayed a signed claim from Tuppence Pike for the destruction of the tender. Sixteen passengers. Five crew. All hands.*
+
+**ADA**  He’s claimed the lot.
+
+**SUNDAY**  Yes.
+
+*Outside, the pilot is showing a little girl how to wind his watch.*
+
+**SUNDAY**  How long before he counts his eight?
+
+**Overhead.** The player takes Sunday’s patrol out to find Pike’s flight before it reaches the mail field. The empty stretch of water where the tender should be stays empty. The eight people at the field left before the attack. Nobody aboard survived.
+
+**Profile.** The mail pilot insists on going back to look. “I told the other eight I’d be twenty minutes.” Sunday has given him the field. Cover his departure and hold Pike off until the search plane clears the headland. Break away to pursue Pike and Ada must take your place, leaving the passenger hangar exposed. Show both duties on the map before the choice. Only a commissioned company can collect D09.
+
+**If the passengers get away.** *At the evening sale the wireless boy pins up the late edition. Pike’s claim fills half a column. Beneath it, in small type, the paper has printed a correction paid for by the eight passengers. All eight have signed it. They give their present address as Last Orders, care of His Majesty’s Minister for Shipping.*
+
+*Sunday borrows Ada’s pencil and circles the price of the advertisement.*
+
+**SUNDAY**  There. That’s what I should’ve charged him.
+
+**ADA**  Who?
+
+**SUNDAY**  The Minister. He wanted the whole business kept out of the papers.
+
 ## Air Marshaled · The other side of the counter
 
 In the default mercenary reel a second pirate stole the payroll while Sunday took the lamp. In a linked run, follow the recorded choice. If the lamp never went missing, replace R31 with a previously stolen unit carrying a different serial. If the payroll arrived, the pilot’s line at the auction becomes *He was going to buy a decent pair this Friday.*
